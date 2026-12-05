@@ -628,8 +628,9 @@ button {
 .services-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
   border: 1px solid var(--border);
-  background-color: var(--bg-surface);
+  background-color: var(--border);
 }
 
 .service-item {
@@ -637,11 +638,8 @@ button {
   flex-direction: column;
   justify-content: space-between;
   padding: clamp(1.5rem, 3vw, 2.25rem);
+  background-color: var(--bg-surface);
   transition: background-color 200ms var(--ease-out);
-}
-
-.service-item + .service-item {
-  border-left: 1px solid var(--border);
 }
 
 .service-item:hover {
@@ -1049,11 +1047,6 @@ button {
   .podcast-grid,
   .writing-band {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .service-item + .service-item {
-    border-left: 0;
-    border-top: 1px solid var(--border);
   }
 
   .project-row {
