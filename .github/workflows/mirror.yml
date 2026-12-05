@@ -1,0 +1,21 @@
+name: Mirror
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  backup:
+    if: github.repository_owner == 'jiacai2050'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Codeberg
+        run: |
+          git push --force \
+            "https://${{ secrets.CBTOKEN }}@codeberg.org/jiacai2050/pages.git" \
+            "refs/remotes/origin/main:refs/heads/pages"
