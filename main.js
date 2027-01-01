@@ -53,6 +53,10 @@
       'service.news.desc':
         'Daily curated top discussions from Hacker News and V2EX with AI-generated Chinese summaries, full-archive search, and RSS feeds.',
       'service.news.meta': 'Hacker News · V2EX · AI Summaries',
+      'service.elpa.title': 'ELPA Proxy',
+      'service.elpa.desc':
+        'Fast ELPA package archive proxy for Emacs users in China, covering GNU ELPA, NonGNU ELPA, MELPA, and MELPA Stable.',
+      'service.elpa.meta': 'Emacs · GNU ELPA · MELPA',
       'service.openService': 'Open service',
       'service.openApp': 'Open app',
       'projects.title': 'Projects & Creations',
@@ -181,6 +185,10 @@
       'service.news.desc':
         '每日精选 Hacker News 与 V2EX 高分热帖，附 AI 中文摘要，支持全站历史搜索与 RSS 订阅。',
       'service.news.meta': 'Hacker News · V2EX · AI 摘要',
+      'service.elpa.title': 'ELPA 代理',
+      'service.elpa.desc':
+        '面向国内 Emacs 用户的 ELPA 包镜像代理，覆盖 GNU ELPA、NonGNU ELPA、MELPA 和 MELPA Stable，装包更稳更快。',
+      'service.elpa.meta': 'Emacs · GNU ELPA · MELPA',
       'service.openService': '访问服务',
       'service.openApp': '打开应用',
       'projects.title': '开源项目',
